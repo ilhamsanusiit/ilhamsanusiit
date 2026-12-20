@@ -4,7 +4,7 @@
 <p align="center">
   <a href="https://kirana-belanja.netlify.app"><img src="https://img.shields.io/badge/Featured-Kirana%20live%20demo-0F766E?style=for-the-badge" alt="Kirana live demo"></a>
   <a href="mailto:ilhamsanusi@gmail.com"><img src="https://img.shields.io/badge/Email-ilhamsanusi%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/ilhamsanusi"><img src="https://img.shields.io/badge/LinkedIn-Ilham%20Sanusi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/ilhamsanusi20/"><img src="https://img.shields.io/badge/LinkedIn-Ilham%20Sanusi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 <p align="center">📍 Padang, Indonesia</p>
