@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" alt="Ilham Sanusi — UI/UX designer for web and mobile apps, Padang, Indonesia" width="100%">
+<img src="assets/hero.webp" alt="Ilham Sanusi, UI/UX designer for web and mobile apps, Padang, Indonesia, with three iPhones showing Chāroute and Kirana" width="100%">
 
 <p align="center">
   <a href="mailto:ilhamsanusiit@gmail.com">Email</a> &nbsp;·&nbsp;
@@ -8,19 +8,29 @@
 
 <br>
 
-<img src="assets/charoute.svg" alt="Case study 01 — Chāroute, mix your own cheese tea" width="100%">
+<img src="assets/charoute.svg" alt="Case study 01, Chāroute, mix your own cheese tea" width="100%">
 
-<img src="assets/charoute-showcase.webp" alt="Chāroute: the landing page scrolling next to the app running on an iPhone, from splash screen to cup builder" width="100%">
+<img src="assets/charoute-mac.webp" alt="Chāroute landing page on a MacBook: flavour slider, then scrolling to the bottom" width="100%">
 
-<p align="center"><sub>Landing page on MacBook · app on iPhone: splash → onboarding → sign in with Google → home → cup builder</sub></p>
+<p align="center">
+  <img src="assets/charoute-1.webp" alt="Chāroute: splash, onboarding, sign in with Google, home, top up" width="32%">
+  <img src="assets/charoute-2.webp" alt="Chāroute: build a cup, cart, checkout, pay with QRIS" width="32%">
+  <img src="assets/charoute-3.webp" alt="Chāroute: live courier tracking, chat with the courier, rating and tip" width="32%">
+</p>
+<p align="center"><sub><b>01</b> Sign in &amp; home &nbsp;·&nbsp; <b>02</b> Build a cup, checkout, pay &nbsp;·&nbsp; <b>03</b> Live courier, chat, rating &amp; tip</sub></p>
 
 <br>
 
-<a href="https://kirana-belanja.netlify.app"><img src="assets/kirana.svg" alt="Case study 02 — Kirana, shop online and pick up in store" width="100%"></a>
+<a href="https://kirana-belanja.netlify.app"><img src="assets/kirana.svg" alt="Case study 02, Kirana, shop online and pick up in store" width="100%"></a>
 
-<a href="https://kirana-belanja.netlify.app"><img src="assets/kirana-showcase.webp" alt="Kirana: the landing page scrolling next to the app running on an iPhone, from splash screen to account" width="100%"></a>
+<a href="https://kirana-belanja.netlify.app"><img src="assets/kirana-mac.webp" alt="Kirana landing page on a MacBook, scrolling from top to bottom" width="100%"></a>
 
-<p align="center"><sub>Landing page on MacBook · app on iPhone: splash → sign-in → home → cart → account · <a href="https://kirana-belanja.netlify.app">open the live site</a></sub></p>
+<p align="center">
+  <img src="assets/kirana-1.webp" alt="Kirana: splash, email code sign-in, profile, home" width="32%">
+  <img src="assets/kirana-2.webp" alt="Kirana: add a bundle, cart, delivery, QRIS, swipe to pay" width="32%">
+  <img src="assets/kirana-3.webp" alt="Kirana: live courier tracking, receipt, review" width="32%">
+</p>
+<p align="center"><sub><b>01</b> Sign in &amp; home &nbsp;·&nbsp; <b>02</b> Cart, checkout, swipe to pay &nbsp;·&nbsp; <b>03</b> Live courier &amp; review &nbsp;·&nbsp; <a href="https://kirana-belanja.netlify.app">open the live site</a></sub></p>
 
 <br>
 
