@@ -69,7 +69,6 @@
 
 ## 📊 GitHub activity
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ilhamsanusiit&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0B3F39&title_color=E8C77A&icon_color=2FD3C1&text_color=FFFFFF" alt="GitHub stats">
   <img height="165" src="https://streak-stats.demolab.com?user=ilhamsanusiit&hide_border=true&background=0B3F39&ring=E8C77A&fire=2FD3C1&currStreakLabel=E8C77A&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=B7DCD6&stroke=1F5F57" alt="GitHub streak">
 </p>
 <p align="center">

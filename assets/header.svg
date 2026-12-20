@@ -50,10 +50,10 @@
   <g transform="translate(1110 70)"><g class="f3"><use href="#cubeg" transform="scale(.6)"/></g></g>
   <circle class="ring" cx="930" cy="125" r="95" fill="none" stroke="#E8C77A" stroke-width="1.5" stroke-dasharray="4 8"/>
   <!-- text -->
-  <text class="up d1" x="70" y="105" fill="#9FE7DD" font-size="18" letter-spacing="6" font-weight="600">HELLO, I'M</text>
-  <text class="up d2" x="66" y="175" fill="url(#gold)" font-size="72" font-weight="800">Ilham Sanusi</text>
-  <text class="up d3" x="70" y="222" fill="#FFFFFF" font-size="26" font-weight="500">UI/UX Designer · Web &amp; Mobile</text>
-  <text class="up d3" x="70" y="258" fill="#B7DCD6" font-size="17">Designing interfaces people love, and prototyping them in real code · Padang, Indonesia</text>
+  <text x="70" y="105" fill="#9FE7DD" font-size="18" letter-spacing="6" font-weight="600">HELLO, I'M</text>
+  <text x="66" y="175" fill="url(#gold)" font-size="72" font-weight="800">Ilham Sanusi</text>
+  <text x="70" y="222" fill="#FFFFFF" font-size="26" font-weight="500">UI/UX Designer · Web &amp; Mobile</text>
+  <text x="70" y="258" fill="#B7DCD6" font-size="17">Designing interfaces people love, and prototyping them in real code · Padang, Indonesia</text>
   <!-- wave -->
   <g class="wave" opacity=".25">
     <path d="M0 300 Q75 285 150 300 T300 300 T450 300 T600 300 T750 300 T900 300 T1050 300 T1200 300 T1350 300 T1500 300 T1650 300 T1800 300 V320 H0Z" fill="#2FD3C1"/>
