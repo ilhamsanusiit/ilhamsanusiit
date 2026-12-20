@@ -12,7 +12,7 @@
 
 <img src="assets/charoute-showcase.webp" alt="Chāroute: the landing page scrolling next to the app running on an iPhone, from splash screen to cup builder" width="100%">
 
-<p align="center"><sub>Landing page on MacBook · app on iPhone: splash → onboarding → sign-in → home → cup builder</sub></p>
+<p align="center"><sub>Landing page on MacBook · app on iPhone: splash → onboarding → sign in with Google → home → cup builder</sub></p>
 
 <br>
 
