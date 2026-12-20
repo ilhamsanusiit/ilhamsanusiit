@@ -73,9 +73,5 @@
   <img height="165" src="https://streak-stats.demolab.com?user=ilhamsanusiit&hide_border=true&background=0B3F39&ring=E8C77A&fire=2FD3C1&currStreakLabel=E8C77A&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=B7DCD6&stroke=1F5F57" alt="GitHub streak">
 </p>
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ilhamsanusiit&bg_color=0B3F39&color=FFFFFF&line=2FD3C1&point=E8C77A&area=true&area_color=2FD3C1&hide_border=true&radius=12" alt="Contribution graph">
-</p>
-
-<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,100:0B3F39&height=110&section=footer&text=Let's%20build%20something%20great&fontSize=22&fontColor=E8C77A&fontAlignY=70" width="100%" alt="footer">
 </p>
