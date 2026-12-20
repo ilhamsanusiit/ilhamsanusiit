@@ -1,109 +1,44 @@
-<a href="https://kirana-belanja.netlify.app">
-  <img src="assets/hero.svg" alt="Ilham Sanusi · UI/UX Designer for Web & Mobile · Flutter & Dart" width="100%">
-</a>
+<img src="assets/hero.svg" alt="Ilham Sanusi — UI/UX designer for web and mobile, based in Padang, Indonesia" width="100%">
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2800&pause=900&color=0F9E92&center=true&vCenter=true&width=700&lines=I+design+apps+people+love+to+use;Web+%26+mobile+UI%2FUX+with+a+native+feel;Designs+you+can+tap%2C+built+in+Flutter+%26+Dart;From+brand+to+launch" alt="Typing intro">
+  <a href="mailto:ilhamsanusi@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/ilhamsanusi20/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/ilhamsns77/">Instagram</a> &nbsp;·&nbsp;
+  <a href="https://kirana-belanja.netlify.app">Kirana (live)</a>
 </p>
 
-<p align="center">
-  <a href="mailto:ilhamsanusi@gmail.com"><img src="https://img.shields.io/badge/Hire%20me-ilhamsanusi%40gmail.com-E8C77A?style=for-the-badge&logo=gmail&logoColor=05211E&labelColor=0F766E" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/ilhamsanusi20/"><img src="https://img.shields.io/badge/LinkedIn-Ilham%20Sanusi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://www.instagram.com/ilhamsns77/"><img src="https://img.shields.io/badge/Instagram-%40ilhamsns77-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <img src="https://komarev.com/ghpvc/?username=ilhamsanusiit&label=Profile%20views&color=0F766E&style=for-the-badge" alt="Profile views">
-</p>
+<img src="assets/services.svg" alt="What I do: UI/UX design, design systems, prototyping in Flutter and on the web" width="100%">
 
-<br>
+<img src="assets/work.svg" alt="Selected work: Chāroute, Kirana, Al-Quran Web App, Bike Sharing Dashboard" width="100%">
 
-<h2 align="center">What I do</h2>
-
-<img src="assets/services.svg" alt="UI/UX Design, Design Systems, Flutter Prototypes" width="100%">
-
-<br><br>
-
-<img src="assets/projects-3d.svg" alt="Featured repositories: Chāroute, Kirana, Al-Quran Web App, Bike Sharing Dashboard" width="100%">
-
-<br><br>
-
-<h2 align="center">Selected work</h2>
-
-<img src="assets/charoute.svg" alt="Chāroute case study: cheese tea brand, web store and ordering app" width="100%">
+<img src="assets/charoute.svg" alt="Chāroute case study" width="100%">
 
 <table>
 <tr>
-<td width="40%" align="center">
-  <img src="assets/charoute-builder.gif" alt="Chāroute live cup builder" width="280">
-</td>
-<td>
-
-### Chāroute · design highlights
-- **Live cup builder:** each size, ice, sugar and topping choice animates into the glass, so customers see their drink before they pay
-- **Warm espresso and orange palette** drawn from the drinks themselves, with bold product photography
-- **Complete brand system:** elephant logo, app icon, cups, flyers and social media covers
-- **Two sides, one system:** a customer ordering app and a seller dashboard that tracks every order
-- **Loyalty built in:** member tiers, points, vouchers and a ChārPay wallet
-- **Bilingual** (Indonesian and English) onboarding
-
-</td>
+<td width="50%" align="center"><img src="assets/charoute-scroll.gif" alt="Chāroute web store, scrolling" width="100%"></td>
+<td width="50%" align="center"><img src="assets/charoute-builder.gif" alt="Chāroute live cup builder" width="230"></td>
+</tr>
+<tr>
+<td align="center"><sub>Web store</sub></td>
+<td align="center"><sub>Live cup builder</sub></td>
 </tr>
 </table>
 
-<p align="center">
-  <img src="assets/charoute-scroll.gif" alt="Chāroute web store scrolling" width="88%">
-</p>
-
-<br>
-
-<a href="https://kirana-belanja.netlify.app">
-  <img src="assets/case-study.svg" alt="Kirana case study: problem, solution, results and design process" width="100%">
-</a>
+<a href="https://kirana-belanja.netlify.app"><img src="assets/kirana.svg" alt="Kirana case study" width="100%"></a>
 
 <table>
 <tr>
-<td width="44%" align="center">
-  <img src="assets/phone-3d.gif" alt="Kirana app on a rotating 3D phone" width="320">
-</td>
-<td>
-
-### Kirana · design highlights
-- **iOS-inspired visual language:** system type, grouped lists, segmented controls, frosted tab bar
-- **Teal and gold brand palette**, with red kept for prices and savings so deals stand out
-- **Five-tab structure** (Home, Saved, Cart, Orders, Account) built around the pickup journey
-- **Passwordless sign-in** with a one-time email code
-- **Membership card** with tiers and coins for repeat shoppers
-- **Installable and offline-ready** on any phone (PWA)
-
-<a href="https://kirana-belanja.netlify.app"><img src="https://img.shields.io/badge/Try%20it%20live%20%E2%86%92-kirana--belanja.netlify.app-0F766E?style=for-the-badge" alt="Try Kirana"></a>
-
-</td>
+<td width="50%" align="center"><a href="https://kirana-belanja.netlify.app"><img src="assets/kirana-scroll.gif" alt="Kirana landing page, scrolling" width="100%"></a></td>
+<td width="50%" align="center"><img src="assets/kirana-demo.gif" alt="Kirana app walkthrough" width="230"></td>
+</tr>
+<tr>
+<td align="center"><sub>Landing page · <a href="https://kirana-belanja.netlify.app">open live site</a></sub></td>
+<td align="center"><sub>App walkthrough</sub></td>
 </tr>
 </table>
 
-<p align="center">
-  <a href="https://kirana-belanja.netlify.app"><img src="assets/kirana-scroll.gif" alt="Kirana landing page scrolling" width="88%"></a>
-</p>
+<img src="assets/contrib.svg" alt="Contribution activity over the last 12 months, in 3D" width="100%">
 
-<details>
-<summary><b>▶ Watch the full Kirana walkthrough</b></summary>
-<br>
-<img src="assets/kirana-showcase.png" alt="Kirana screens: home, cart, orders, account" width="100%">
-<p align="center"><img src="assets/kirana-demo.gif" alt="Kirana walkthrough" width="300"></p>
-</details>
+<a href="mailto:ilhamsanusi@gmail.com"><img src="assets/cta.svg" alt="Have a product in mind? ilhamsanusi@gmail.com" width="100%"></a>
 
-<br>
-
-<h2 align="center">Toolkit</h2>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,html,css,js,react,supabase,firebase,netlify,vercel,python,git,github,vscode&perline=7" alt="Flutter, Dart, HTML, CSS, JavaScript, React, Supabase, Firebase, Netlify, Vercel, Python, Git, GitHub, VS Code">
-</p>
-
-<br>
-
-<img src="assets/contrib-3d.svg" alt="3D contribution graph" width="100%">
-
-<br>
-
-<a href="mailto:ilhamsanusi@gmail.com">
-  <img src="assets/cta.svg" alt="Have a product in mind? Email ilhamsanusi@gmail.com" width="100%">
-</a>
+<p align="center"><sub>Tools: Flutter · Dart · HTML · CSS · JavaScript · React · Supabase · Firebase · Python</sub></p>
