@@ -1,7 +1,7 @@
 <img src="assets/hero.svg" alt="Ilham Sanusi — UI/UX designer for web and mobile apps, Padang, Indonesia" width="100%">
 
 <p align="center">
-  <a href="mailto:ilhamsanusi@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="mailto:ilhamsanusiit@gmail.com">Email</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/ilhamsanusi20/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://www.instagram.com/ilhamsns77/">Instagram</a>
 </p>
@@ -26,6 +26,6 @@
 
 <img src="assets/contrib.svg" alt="Contribution activity over the last 12 months, in 3D" width="100%">
 
-<a href="mailto:ilhamsanusi@gmail.com"><img src="assets/cta.svg" alt="Have a product in mind? ilhamsanusi@gmail.com" width="100%"></a>
+<a href="mailto:ilhamsanusiit@gmail.com"><img src="assets/cta.svg" alt="Have a product in mind? ilhamsanusiit@gmail.com" width="100%"></a>
 
 <p align="center"><sub>Tools: Flutter · Dart · HTML · CSS · JavaScript · React · Supabase · Firebase · Python</sub></p>
