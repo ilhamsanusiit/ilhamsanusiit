@@ -16,11 +16,11 @@
 <table>
 <tr>
 <td width="50%" align="center"><img src="assets/charoute-scroll.gif" alt="Chāroute web store, scrolling" width="100%"></td>
-<td width="50%" align="center"><img src="assets/charoute-builder.gif" alt="Chāroute live cup builder" width="230"></td>
+<td width="50%" align="center"><img src="assets/charoute-app.gif" alt="Chāroute app flow: splash, onboarding, sign-in, home, cup builder" width="260"></td>
 </tr>
 <tr>
-<td align="center"><sub>Web store</sub></td>
-<td align="center"><sub>Live cup builder</sub></td>
+<td align="center"><sub>Landing page: flavour slider, then the full page</sub></td>
+<td align="center"><sub>App: splash → sign-in → home → cup builder</sub></td>
 </tr>
 </table>
 
@@ -29,11 +29,11 @@
 <table>
 <tr>
 <td width="50%" align="center"><a href="https://kirana-belanja.netlify.app"><img src="assets/kirana-scroll.gif" alt="Kirana landing page, scrolling" width="100%"></a></td>
-<td width="50%" align="center"><img src="assets/kirana-demo.gif" alt="Kirana app walkthrough" width="230"></td>
+<td width="50%" align="center"><img src="assets/kirana-app.gif" alt="Kirana app flow: splash, sign-in, home, cart, orders, account" width="260"></td>
 </tr>
 <tr>
 <td align="center"><sub>Landing page · <a href="https://kirana-belanja.netlify.app">open live site</a></sub></td>
-<td align="center"><sub>App walkthrough</sub></td>
+<td align="center"><sub>App: splash → sign-in → home → cart → account</sub></td>
 </tr>
 </table>
 
