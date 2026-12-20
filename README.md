@@ -12,7 +12,7 @@
 
 <img src="assets/charoute-showcase.webp" alt="Chāroute: the landing page scrolling next to the app running on an iPhone, from splash screen to cup builder" width="100%">
 
-<p align="center"><sub>Landing page on the left · app on iPhone on the right: splash → onboarding → sign-in → home → cup builder</sub></p>
+<p align="center"><sub>Landing page on MacBook · app on iPhone: splash → onboarding → sign-in → home → cup builder</sub></p>
 
 <br>
 
@@ -20,7 +20,7 @@
 
 <a href="https://kirana-belanja.netlify.app"><img src="assets/kirana-showcase.webp" alt="Kirana: the landing page scrolling next to the app running on an iPhone, from splash screen to account" width="100%"></a>
 
-<p align="center"><sub>Landing page on the left · app on iPhone on the right: splash → sign-in → home → cart → account · <a href="https://kirana-belanja.netlify.app">open the live site</a></sub></p>
+<p align="center"><sub>Landing page on MacBook · app on iPhone: splash → sign-in → home → cart → account · <a href="https://kirana-belanja.netlify.app">open the live site</a></sub></p>
 
 <br>
 
