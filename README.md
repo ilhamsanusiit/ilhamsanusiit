@@ -13,29 +13,17 @@
 
 <img src="assets/charoute.svg" alt="Chāroute case study" width="100%">
 
-<table>
-<tr>
-<td width="50%" align="center"><img src="assets/charoute-scroll.gif" alt="Chāroute web store, scrolling" width="100%"></td>
-<td width="50%" align="center"><img src="assets/charoute-app.gif" alt="Chāroute app flow: splash, onboarding, sign-in, home, cup builder" width="260"></td>
-</tr>
-<tr>
-<td align="center"><sub>Landing page: flavour slider, then the full page</sub></td>
-<td align="center"><sub>App: splash → sign-in → home → cup builder</sub></td>
-</tr>
-</table>
+<img src="assets/charoute-landing.webp" alt="Chāroute landing page: flavour slider, then the whole page scrolling" width="100%">
+<p align="center"><sub>Landing page · flavour slider, then the whole page</sub></p>
+
+<p align="center"><img src="assets/charoute-app.gif" alt="Chāroute app flow: splash, onboarding, sign-in, home, cup builder" width="300"><br><sub>App · splash → sign-in → home → cup builder</sub></p>
 
 <a href="https://kirana-belanja.netlify.app"><img src="assets/kirana.svg" alt="Kirana case study" width="100%"></a>
 
-<table>
-<tr>
-<td width="50%" align="center"><a href="https://kirana-belanja.netlify.app"><img src="assets/kirana-scroll.gif" alt="Kirana landing page, scrolling" width="100%"></a></td>
-<td width="50%" align="center"><img src="assets/kirana-app.gif" alt="Kirana app flow: splash, sign-in, home, cart, orders, account" width="260"></td>
-</tr>
-<tr>
-<td align="center"><sub>Landing page · <a href="https://kirana-belanja.netlify.app">open live site</a></sub></td>
-<td align="center"><sub>App: splash → sign-in → home → cart → account</sub></td>
-</tr>
-</table>
+<a href="https://kirana-belanja.netlify.app"><img src="assets/kirana-landing.webp" alt="Kirana landing page scrolling from top to bottom" width="100%"></a>
+<p align="center"><sub>Landing page · <a href="https://kirana-belanja.netlify.app">open the live site</a></sub></p>
+
+<p align="center"><img src="assets/kirana-app.gif" alt="Kirana app flow: splash, sign-in, home, cart, orders, account" width="300"><br><sub>App · splash → sign-in → home → cart → account</sub></p>
 
 <img src="assets/contrib.svg" alt="Contribution activity over the last 12 months, in 3D" width="100%">
 
