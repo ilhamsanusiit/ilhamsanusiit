@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320"><defs><style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+.float1{animation:fl 6s ease-in-out infinite}
+.float2{animation:fl 7s ease-in-out infinite -2.5s}
+.float3{animation:fl 5.5s ease-in-out infinite -1.2s}
+.float4{animation:fl 8s ease-in-out infinite -4s}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.pulse{animation:pu 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pu{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(1.9)}}
+.drift1{animation:d1 14s ease-in-out infinite}
+.drift2{animation:d2 18s ease-in-out infinite}
+@keyframes d1{0%,100%{transform:translate(0,0)}50%{transform:translate(120px,40px)}}
+@keyframes d2{0%,100%{transform:translate(0,0)}50%{transform:translate(-140px,-30px)}}
+.shine{animation:sh 5s ease-in-out infinite}
+@keyframes sh{0%{transform:translateX(-400px)}60%,100%{transform:translateX(1400px)}}
+</style>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E8C77A"/><stop offset=".5" stop-color="#FFF1CC"/><stop offset="1" stop-color="#D9A94F"/>
+    </linearGradient>
+    <linearGradient id="goldAnim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D9A94F"/><stop offset=".4" stop-color="#E8C77A"/><stop offset=".5" stop-color="#FFF6DD"/><stop offset=".6" stop-color="#E8C77A"/><stop offset="1" stop-color="#D9A94F"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0" dur="3.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".16"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".05"/>
+    </linearGradient>
+    <linearGradient id="shineG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur80" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="24" stdDeviation="22" flood-color="#000" flood-opacity=".55"/></filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity=".35"/></filter>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#fff" fill-opacity=".07"/></pattern>
+    
+  <clipPath id="clip"><rect width="1280" height="320" rx="28"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+  <rect width="1280" height="320" fill="#05211E"/>
+  <g filter="url(#blur80)">
+    <circle class="drift1" cx="256.0" cy="48.0" r="144.0" fill="#0F766E" opacity=".75"/>
+    <circle class="drift2" cx="1088.0" cy="288.0" r="144.0" fill="#14B8A6" opacity=".35"/>
+    <circle class="drift1" cx="896.0" cy="32.0" r="96.0" fill="#E8C77A" opacity=".16"/>
+  </g>
+  <rect width="1280" height="320" fill="url(#dots)"/>
+  <rect class="shine" x="0" y="0" width="300" height="320" fill="url(#shineG)" transform="skewX(-20)"/>
+  <rect x=".5" y=".5" width="1279" height="319" rx="28" fill="none" stroke="#fff" stroke-opacity=".10"/>
+<g transform="translate(40 46)"><g class="float1" filter="url(#soft)">
+      <rect width="380" height="236" rx="20" fill="#0B2E2A" fill-opacity=".7"/>
+      <rect width="380" height="236" rx="20" fill="url(#glass)" stroke="#fff" stroke-opacity=".14"/>
+      <rect x="0" y="0" width="380" height="4" rx="2" fill="url(#goldAnim)"/>
+      <rect x="24" y="26" width="52" height="52" rx="14" fill="#0F766E" fill-opacity=".55" stroke="#2FD3C1" stroke-opacity=".45"/>
+      <text x="50" y="61" text-anchor="middle" font-size="26">🎨</text>
+      <text x="356" y="58" text-anchor="end" font-size="40" font-weight="800" fill="#ffffff" fill-opacity=".08">01</text>
+      <text x="24" y="114" font-size="24" font-weight="800" fill="#FFFFFF">UI/UX Design</text>
+      <text x="24" y="138" font-size="14" fill="#E8C77A" font-weight="600">Web &amp; mobile apps</text><circle cx="30" cy="168" r="3.5" fill="#2FD3C1"/><text x="44" y="173" font-size="14.5" fill="#CDEBE6">User flows and wireframes</text><circle cx="30" cy="192" r="3.5" fill="#2FD3C1"/><text x="44" y="197" font-size="14.5" fill="#CDEBE6">High-fidelity, pixel-perfect UI</text><circle cx="30" cy="216" r="3.5" fill="#2FD3C1"/><text x="44" y="221" font-size="14.5" fill="#CDEBE6">Native-feeling iOS &amp; Android</text></g></g><g transform="translate(450 46)"><g class="float2" filter="url(#soft)">
+      <rect width="380" height="236" rx="20" fill="#0B2E2A" fill-opacity=".7"/>
+      <rect width="380" height="236" rx="20" fill="url(#glass)" stroke="#fff" stroke-opacity=".14"/>
+      <rect x="0" y="0" width="380" height="4" rx="2" fill="url(#goldAnim)"/>
+      <rect x="24" y="26" width="52" height="52" rx="14" fill="#0F766E" fill-opacity=".55" stroke="#2FD3C1" stroke-opacity=".45"/>
+      <text x="50" y="61" text-anchor="middle" font-size="26">🧩</text>
+      <text x="356" y="58" text-anchor="end" font-size="40" font-weight="800" fill="#ffffff" fill-opacity=".08">02</text>
+      <text x="24" y="114" font-size="24" font-weight="800" fill="#FFFFFF">Design Systems</text>
+      <text x="24" y="138" font-size="14" fill="#E8C77A" font-weight="600">Consistent at any scale</text><circle cx="30" cy="168" r="3.5" fill="#2FD3C1"/><text x="44" y="173" font-size="14.5" fill="#CDEBE6">Color, type and spacing tokens</text><circle cx="30" cy="192" r="3.5" fill="#2FD3C1"/><text x="44" y="197" font-size="14.5" fill="#CDEBE6">Reusable component libraries</text><circle cx="30" cy="216" r="3.5" fill="#2FD3C1"/><text x="44" y="221" font-size="14.5" fill="#CDEBE6">Clear handoff to developers</text></g></g><g transform="translate(860 46)"><g class="float3" filter="url(#soft)">
+      <rect width="380" height="236" rx="20" fill="#0B2E2A" fill-opacity=".7"/>
+      <rect width="380" height="236" rx="20" fill="url(#glass)" stroke="#fff" stroke-opacity=".14"/>
+      <rect x="0" y="0" width="380" height="4" rx="2" fill="url(#goldAnim)"/>
+      <rect x="24" y="26" width="52" height="52" rx="14" fill="#0F766E" fill-opacity=".55" stroke="#2FD3C1" stroke-opacity=".45"/>
+      <text x="50" y="61" text-anchor="middle" font-size="26">📱</text>
+      <text x="356" y="58" text-anchor="end" font-size="40" font-weight="800" fill="#ffffff" fill-opacity=".08">03</text>
+      <text x="24" y="114" font-size="24" font-weight="800" fill="#FFFFFF">Flutter Prototypes</text>
+      <text x="24" y="138" font-size="14" fill="#E8C77A" font-weight="600">Designs you can tap</text><circle cx="30" cy="168" r="3.5" fill="#2FD3C1"/><text x="44" y="173" font-size="14.5" fill="#CDEBE6">Flutter &amp; Dart mobile builds</text><circle cx="30" cy="192" r="3.5" fill="#2FD3C1"/><text x="44" y="197" font-size="14.5" fill="#CDEBE6">Responsive web and PWA</text><circle cx="30" cy="216" r="3.5" fill="#2FD3C1"/><text x="44" y="221" font-size="14.5" fill="#CDEBE6">From prototype to launch</text></g></g></g></svg>
