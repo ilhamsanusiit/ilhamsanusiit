@@ -48,6 +48,10 @@
 </tr>
 </table>
 
+<p align="center">
+  <img src="assets/charoute-scroll.gif" alt="Chāroute web store scrolling" width="88%">
+</p>
+
 <br>
 
 <a href="https://kirana-belanja.netlify.app">
@@ -75,12 +79,15 @@
 </tr>
 </table>
 
+<p align="center">
+  <a href="https://kirana-belanja.netlify.app"><img src="assets/kirana-scroll.gif" alt="Kirana landing page scrolling" width="88%"></a>
+</p>
+
 <details>
 <summary><b>▶ Watch the full Kirana walkthrough</b></summary>
 <br>
 <img src="assets/kirana-showcase.png" alt="Kirana screens: home, cart, orders, account" width="100%">
 <p align="center"><img src="assets/kirana-demo.gif" alt="Kirana walkthrough" width="300"></p>
-<p align="center"><img src="assets/kirana-landing.png" alt="Kirana landing page" width="100%"></p>
 </details>
 
 <br>
