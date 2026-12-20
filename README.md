@@ -21,6 +21,10 @@
 
 <br><br>
 
+<img src="assets/projects-3d.svg" alt="Featured repositories: Chāroute, Kirana, Al-Quran Web App, Bike Sharing Dashboard" width="100%">
+
+<br><br>
+
 <h2 align="center">Selected work</h2>
 
 <img src="assets/charoute.svg" alt="Chāroute case study: cheese tea brand, web store and ordering app" width="100%">
@@ -87,18 +91,9 @@
   <img src="https://skillicons.dev/icons?i=flutter,dart,html,css,js,react,supabase,firebase,netlify,vercel,python,git,github,vscode&perline=7" alt="Flutter, Dart, HTML, CSS, JavaScript, React, Supabase, Firebase, Netlify, Vercel, Python, Git, GitHub, VS Code">
 </p>
 
-<h2 align="center">More work</h2>
-
-| Project | What it is |
-|---|---|
-| **Al-Quran Web App** | A calm reading experience for the Qur'an on the web, built with React |
-| **Bike Sharing Dashboard** | Rental data turned into a clear, interactive dashboard (Python, Streamlit) |
-
 <br>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ilhamsanusiit&hide_border=true&background=05211E&ring=E8C77A&fire=2FD3C1&currStreakLabel=E8C77A&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A9D5CE&stroke=1F5F57&border_radius=20" alt="GitHub streak" width="560">
-</p>
+<img src="assets/contrib-3d.svg" alt="3D contribution graph" width="100%">
 
 <br>
 
